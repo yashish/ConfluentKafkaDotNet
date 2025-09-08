@@ -49,5 +49,11 @@ This repository contains sample .NET applications for producing and consuming me
 - Kafka cluster and topic details can be configured in the respective `.cs` files or via external config files if implemented.
 - API keys and cluster configuration samples are provided in `api-key.txt` and `cluster_config.txt`.
 
+## Why Streaming and Async processing
+The streaming nature of these applications allows them to be more robust. 
+The system can be scaled up or down by adding additional message consumers. 
+Portions of the system can even be taken offline without an immediate impact on the users. 
+And new features can be added quickly by stitching together data from a variety of events already flowing through the system.
+
 ## License
 This project is for educational purposes.
